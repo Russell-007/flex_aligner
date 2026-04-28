@@ -26,7 +26,7 @@ import Male from "../../Assets/Male.png";
 import React, { useEffect, useState } from "react";
 import DataTable from "react-data-table-component";
 import axios from "axios";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import $ from "jquery";
 import { useParams } from "react-router-dom";
 import Swal from "sweetalert2";
@@ -1298,6 +1298,10 @@ extra?.IntraOralMoreImagesList && (
                       ></img>
                   </Stack>
                 </Col>
+              </Row>
+              <Row className="mt-4 mb-5">
+                <button className="edit-patient-btn"  onClick={() =>{ navigate(`/add-treatment-plan/${patient[0].PatientId}`);
+                }}>Edit</button>
               </Row>
               <Row className="mb-5">
                   <Col>

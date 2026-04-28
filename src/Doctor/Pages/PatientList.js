@@ -122,7 +122,7 @@ const [loading, setloading] = useState(false)
 
     {
       name: "Add Treatment Plan",
-      cell: row => <button className="edit-patient-btn"  onClick={() =>{ RoleId==="1"? navigate(`/patient-details/${row?.PatientId}`):navigate(`/patient-details-doc/${row?.PatientId}`);
+      cell: row => <button className="edit-patient-btn"  onClick={() =>{ RoleId==="1"? navigate(`/add-treatment-plan/${row?.PatientId}`):navigate(`/add-treatment-plan/${row?.PatientId}`);
     console.log(patient);
     }}>Edit</button>
     },

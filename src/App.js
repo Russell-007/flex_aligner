@@ -4,6 +4,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import AddDoctor from "./Admin/Pages/AddDoctor";
 import DoctorsList from "./Admin/Pages/DoctorsList";
 import AddPatient from "./Doctor/Pages/AddPatient";
+import AddTreatmentPlan from "./Doctor/Pages/AddTreatmentPlan";
 // import PatientLogin from "./Doctor/Pages/PatientLogin";
 import Upload from "./Doctor/Pages/Upload";
 import PatientList from "./Doctor/Pages/PatientList";
@@ -47,6 +48,7 @@ function App() {
           <Route path="/add-doctor" element={<AddDoctor />} />
           <Route path="/view-doctors" element={<DoctorsList />} />
           <Route path="/add-patient" element={<AddPatient />} />
+          <Route path="/add-treatment-plan/:PatientId" element={<AddTreatmentPlan />} />
           <Route path="/upload" element={<Upload />} />
           <Route path="/doctor-dashboard/:DoctorUserId" element={<Dashboard/>}/>
           <Route path="/patient-list/:DoctorUserId" element={<PatientList />} />
