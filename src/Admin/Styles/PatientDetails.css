@@ -1,0 +1,61 @@
+.vid-row2{
+    max-height: 400px !important;
+    overflow-x: hidden !important;
+    overflow-y: scroll !important;
+    /* display: flex; */
+}
+.vid-row2-noVid{
+    max-height: max-content !important;
+}
+
+.vidDel{
+   cursor: pointer;
+   
+}
+
+.vid-row{
+    overflow-x: scroll !important;
+    overflow-y: hidden !important;
+}
+
+.obj-size{
+    /* background-size: cover !important; */
+    /* height: max-content; */
+    height: 100vh;
+    width: -webkit-fill-available !important;
+/* width: fit-content; */
+}
+
+
+.approval-btn{
+    background-color: #c49358;
+    color: white;
+}
+
+.vid-reason{
+    font-weight: 500 !important;
+}
+
+.sub-reason{
+    background-color: #c49358;
+    color: white;
+    float: right;
+}
+
+
+.rej-btn{
+    background-color: #c49358;
+    color: white;
+}
+
+.vid-status{
+    font-size: 1em;
+    font-weight: 500;
+    color: #169c04;
+}
+
+.vid-status2{
+    font-size: 1em;
+    font-weight: 500;
+    color: red;
+}
